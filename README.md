@@ -1,2 +1,20 @@
-# AhdungTV-Home-Music-Lesson
-AhdungTV Home Music Lesson မှ နွေးထွေးစွာ ကြိုဆိုပါတယ်။ Kabu gara let, hkap tau hkalum la ga ai. Welcome to AhdungTV Music Ministry—a gospel music ministry sharing Myanmar (Burmese), Kachin and ethnic language worship songs, as well as a music learning center offering classes in Piano, Violin, Guitar, and more. 🎵🎹🎻🎸
+# AhdungTV Flutter MVP
+
+AhdungTV Version 1.0 starter project.
+
+## Build on Codemagic
+This repository is configured with `codemagic.yaml`.
+Connect the GitHub repository to Codemagic and start the `AhdungTV Android APK` workflow.
+
+The workflow generates Android platform files, resolves Flutter dependencies, and builds a debug APK.
+
+## Current scope
+- Home screen
+- News section placeholder
+- Videos section placeholder
+- Learn section placeholder
+- Church section placeholder
+- Profile placeholder
+
+## Not connected yet
+Firebase Authentication, Firestore, Storage, video hosting, admin publishing tools, and live content are not configured in this MVP.
